@@ -1,12 +1,12 @@
 {
   "meta": {
-    "day": 97,
+    "day": 98,
     "totalDays": 100,
     "totalPlayers": 100,
     "passedCount": 37,
-    "reportRateToday": 0.04,
-    "updatedAt": "2026-11-28",
-    "generatedAt": "2026-11-28 23:33"
+    "reportRateToday": 0.01,
+    "updatedAt": "2026-11-29",
+    "generatedAt": "2026-11-29 06:32"
   },
   "leaderboard": [
     {
@@ -16,17 +16,17 @@
       "fatPct": 0.3023255813953489,
       "passed": true,
       "rank": 1,
-      "histKey": "c50116911acf3fba0d0b757649677d6a46a3d0cbcb47b68d2ba2d0e8ccaf25d4"
+      "histKey": "216c6ee39fe3bbc60ec1f6eb13ac99206cb25895e8ba596236291f0016b097cd"
     },
     {
       "pid": "aa6c84c9",
       "nickname": "胖胖班峻毓",
-      "weightPct": 0.1112322791712105,
+      "weightPct": 0.12431842966194118,
       "fatPct": 0.19157088122605362,
       "passed": true,
       "rockets": 1,
       "rank": 2,
-      "histKey": "c05972a01ef7bc6ada64e7c1fd2e2a64fab6cf37c6c24409fe494d4246a5f119"
+      "histKey": "dfe981c09a4f63c6f49997646090351f0e3d927859e9ea8c14e2463551f3ff31"
     },
     {
       "pid": "8ac2b59c",
@@ -35,7 +35,7 @@
       "fatPct": 0.1496598639455782,
       "passed": true,
       "rank": 3,
-      "histKey": "acbfc08844620175a4eff8d8fe3e98e61e71887f58f0fba81b5eaea48fb5b600"
+      "histKey": "61efb4720463ebe3306b125a5422ffee0f385a78580b8fc5ce4fb4a571ab0bd6"
     },
     {
       "pid": "dc9ec1fb",
@@ -44,7 +44,7 @@
       "fatPct": 0.15481171548117154,
       "passed": true,
       "rank": 4,
-      "histKey": "32b8eb539ac311f3be717dabf262f8292292bd7053ee571265a79839962336eb"
+      "histKey": "8fc66a6b6d6405add0f80376d4c68a79e9a3f551f551653e7056314c157f12a1"
     },
     {
       "pid": "27f80350",
@@ -53,7 +53,7 @@
       "fatPct": 0.12979351032448375,
       "passed": true,
       "rank": 5,
-      "histKey": "69a862d5a4a7c122befcb2616d1a3131d4226eee03b4acfd5e7d6b5e82cdcc5c"
+      "histKey": "c13c0a521b47f1e3ae0300907dbf3d34ae9d6fe5ee47d83c874bb941d2f382a3"
     },
     {
       "pid": "8c77daee",
