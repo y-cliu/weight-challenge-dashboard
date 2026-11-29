@@ -4,9 +4,9 @@
     "totalDays": 100,
     "totalPlayers": 100,
     "passedCount": 37,
-    "reportRateToday": 0,
+    "reportRateToday": 0.01,
     "updatedAt": "2026-11-30",
-    "generatedAt": "2026-11-30 06:32"
+    "generatedAt": "2026-11-30 07:32"
   },
   "leaderboard": [
     {
@@ -227,8 +227,8 @@
     {
       "pid": "6cf7d516",
       "nickname": "翔",
-      "weightPct": 0.08485499462943064,
-      "fatPct": 0.017421602787456445,
+      "weightPct": 0.09774436090225558,
+      "fatPct": 0.003484320557491215,
       "passed": false,
       "rank": 27
     },
