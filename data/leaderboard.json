@@ -4,9 +4,9 @@
     "totalDays": 100,
     "totalPlayers": 100,
     "passedCount": 37,
-    "reportRateToday": 0.01,
+    "reportRateToday": 0.02,
     "updatedAt": "2026-11-29",
-    "generatedAt": "2026-11-29 09:32"
+    "generatedAt": "2026-11-29 10:32"
   },
   "leaderboard": [
     {
@@ -80,12 +80,21 @@
       "rank": 8
     },
     {
+      "pid": "9d3c0d53",
+      "nickname": "火日立",
+      "weightPct": 0.05614973262032089,
+      "fatPct": 0.2972972972972973,
+      "passed": true,
+      "rockets": 3,
+      "rank": 9
+    },
+    {
       "pid": "07cce5f3",
       "nickname": "姜姜",
       "weightPct": 0.05346294046172529,
       "fatPct": 0.21612903225806449,
       "passed": true,
-      "rank": 9
+      "rank": 10
     },
     {
       "pid": "e989771e",
@@ -93,7 +102,7 @@
       "weightPct": 0.08842297174111215,
       "fatPct": 0.10704225352112678,
       "passed": true,
-      "rank": 10
+      "rank": 11
     },
     {
       "pid": "b7405e59",
@@ -102,15 +111,6 @@
       "fatPct": 0.1467576791808874,
       "passed": true,
       "rockets": 2,
-      "rank": 11
-    },
-    {
-      "pid": "9d3c0d53",
-      "nickname": "火日立",
-      "weightPct": 0.03877005347593571,
-      "fatPct": 0.24324324324324326,
-      "passed": true,
-      "rockets": 3,
       "rank": 12
     },
     {
