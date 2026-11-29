@@ -1,12 +1,12 @@
 {
   "meta": {
-    "day": 98,
+    "day": 99,
     "totalDays": 100,
     "totalPlayers": 100,
     "passedCount": 37,
-    "reportRateToday": 0.06,
-    "updatedAt": "2026-11-29",
-    "generatedAt": "2026-11-30 00:12"
+    "reportRateToday": 0,
+    "updatedAt": "2026-11-30",
+    "generatedAt": "2026-11-30 06:32"
   },
   "leaderboard": [
     {
@@ -16,7 +16,7 @@
       "fatPct": 0.3023255813953489,
       "passed": true,
       "rank": 1,
-      "histKey": "216c6ee39fe3bbc60ec1f6eb13ac99206cb25895e8ba596236291f0016b097cd"
+      "histKey": "7363bbf36e1947a1a9eca0150378e144c4da57d3afccf74fb4206a9fe382771a"
     },
     {
       "pid": "aa6c84c9",
@@ -24,9 +24,8 @@
       "weightPct": 0.12431842966194118,
       "fatPct": 0.19157088122605362,
       "passed": true,
-      "rockets": 1,
       "rank": 2,
-      "histKey": "dfe981c09a4f63c6f49997646090351f0e3d927859e9ea8c14e2463551f3ff31"
+      "histKey": "af3ac7431e916659d33db582a3465cdcb63d2e566d02918d1db99a76758f1dab"
     },
     {
       "pid": "8ac2b59c",
@@ -35,7 +34,7 @@
       "fatPct": 0.1496598639455782,
       "passed": true,
       "rank": 3,
-      "histKey": "61efb4720463ebe3306b125a5422ffee0f385a78580b8fc5ce4fb4a571ab0bd6"
+      "histKey": "7a5c417398580453a45aa2dd1c6c388e286138d0ccba1a7080d10edfe42fa03c"
     },
     {
       "pid": "dc9ec1fb",
@@ -44,7 +43,7 @@
       "fatPct": 0.15481171548117154,
       "passed": true,
       "rank": 4,
-      "histKey": "8fc66a6b6d6405add0f80376d4c68a79e9a3f551f551653e7056314c157f12a1"
+      "histKey": "cd68d61b019706499008beda9e795e4226e7dce92aa8b88610a3135e429ad90f"
     },
     {
       "pid": "27f80350",
@@ -52,8 +51,9 @@
       "weightPct": 0.10689310689310678,
       "fatPct": 0.12979351032448375,
       "passed": true,
+      "rockets": 2,
       "rank": 5,
-      "histKey": "c13c0a521b47f1e3ae0300907dbf3d34ae9d6fe5ee47d83c874bb941d2f382a3"
+      "histKey": "c49f22d84ac1a855f9b43ba8f314ab8056016edcdfec739d9dbf48bc3b46b0e2"
     },
     {
       "pid": "8c77daee",
@@ -110,7 +110,6 @@
       "weightPct": 0.04860392967942092,
       "fatPct": 0.1467576791808874,
       "passed": true,
-      "rockets": 2,
       "rank": 12
     },
     {
@@ -607,6 +606,7 @@
       "weightPct": 0.12558139534883722,
       "fatPct": -0.14529914529914534,
       "passed": true,
+      "rockets": 1,
       "rank": 74
     },
     {
