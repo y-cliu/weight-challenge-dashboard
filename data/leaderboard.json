@@ -4,9 +4,9 @@
     "totalDays": 100,
     "totalPlayers": 100,
     "passedCount": 37,
-    "reportRateToday": 0.05,
+    "reportRateToday": 0.06,
     "updatedAt": "2026-11-29",
-    "generatedAt": "2026-11-29 21:32"
+    "generatedAt": "2026-11-29 23:32"
   },
   "leaderboard": [
     {
@@ -58,7 +58,7 @@
     {
       "pid": "8c77daee",
       "nickname": "火蜥蜴",
-      "weightPct": 0.07967313585291125,
+      "weightPct": 0.08069458631256389,
       "fatPct": 0.15333333333333338,
       "passed": true,
       "rank": 6
