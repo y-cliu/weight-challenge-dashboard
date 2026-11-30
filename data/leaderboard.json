@@ -1,31 +1,31 @@
 {
   "meta": {
-    "day": 99,
+    "day": 100,
     "totalDays": 100,
     "totalPlayers": 100,
     "passedCount": 37,
-    "reportRateToday": 0.09,
-    "updatedAt": "2026-11-30",
-    "generatedAt": "2026-12-01 00:12"
+    "reportRateToday": 0.01,
+    "updatedAt": "2026-12-01",
+    "generatedAt": "2026-12-01 06:31"
   },
   "leaderboard": [
+    {
+      "pid": "aa6c84c9",
+      "nickname": "胖胖班峻毓",
+      "weightPct": 0.14176663031624864,
+      "fatPct": 0.19157088122605362,
+      "passed": true,
+      "rank": 1,
+      "histKey": "857cb1aa-94a4-4b83-b8e0-bc2bebb4fd37"
+    },
     {
       "pid": "1ed92c63",
       "nickname": "Wen",
       "weightPct": 0.12499999999999993,
       "fatPct": 0.3023255813953489,
       "passed": true,
-      "rank": 1,
-      "histKey": "7363bbf36e1947a1a9eca0150378e144c4da57d3afccf74fb4206a9fe382771a"
-    },
-    {
-      "pid": "aa6c84c9",
-      "nickname": "胖胖班峻毓",
-      "weightPct": 0.1221374045801527,
-      "fatPct": 0.19157088122605362,
-      "passed": true,
       "rank": 2,
-      "histKey": "af3ac7431e916659d33db582a3465cdcb63d2e566d02918d1db99a76758f1dab"
+      "histKey": "cf397aaf-692b-4085-ac1b-18cb76cca808"
     },
     {
       "pid": "8ac2b59c",
@@ -34,7 +34,7 @@
       "fatPct": 0.1496598639455782,
       "passed": true,
       "rank": 3,
-      "histKey": "7a5c417398580453a45aa2dd1c6c388e286138d0ccba1a7080d10edfe42fa03c"
+      "histKey": "e8964cf1-2a71-4365-a2ca-81506347a3c1"
     },
     {
       "pid": "dc9ec1fb",
@@ -43,7 +43,7 @@
       "fatPct": 0.15481171548117154,
       "passed": true,
       "rank": 4,
-      "histKey": "cd68d61b019706499008beda9e795e4226e7dce92aa8b88610a3135e429ad90f"
+      "histKey": "328a9338-0862-4b53-9176-6072c9023abe"
     },
     {
       "pid": "27f80350",
@@ -53,7 +53,7 @@
       "passed": true,
       "rockets": 2,
       "rank": 5,
-      "histKey": "c49f22d84ac1a855f9b43ba8f314ab8056016edcdfec739d9dbf48bc3b46b0e2"
+      "histKey": "73bbb6ee-f9cf-406a-9d75-b0d3ef2da66f"
     },
     {
       "pid": "8c77daee",
