@@ -4,9 +4,9 @@
     "totalDays": 100,
     "totalPlayers": 100,
     "passedCount": 37,
-    "reportRateToday": 0.04,
+    "reportRateToday": 0.06,
     "updatedAt": "2026-12-01",
-    "generatedAt": "2026-12-01 20:32"
+    "generatedAt": "2026-12-01 21:32"
   },
   "leaderboard": [
     {
@@ -371,7 +371,7 @@
     {
       "pid": "3d34da95",
       "nickname": "生命鬥士",
-      "weightPct": 0.03301384451544205,
+      "weightPct": 0.03407880724174657,
       "fatPct": "",
       "passed": false,
       "rank": 45
