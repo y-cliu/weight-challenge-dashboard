@@ -4,9 +4,9 @@
     "totalDays": 100,
     "totalPlayers": 100,
     "passedCount": 37,
-    "reportRateToday": 0.01,
+    "reportRateToday": 0.02,
     "updatedAt": "2026-12-01",
-    "generatedAt": "2026-12-01 10:32"
+    "generatedAt": "2026-12-01 11:33"
   },
   "leaderboard": [
     {
@@ -28,22 +28,22 @@
       "histKey": "cf397aaf-692b-4085-ac1b-18cb76cca808"
     },
     {
+      "pid": "dc9ec1fb",
+      "nickname": "郭阿斌",
+      "weightPct": 0.103850641773629,
+      "fatPct": 0.17991631799163169,
+      "passed": true,
+      "rank": 3,
+      "histKey": "328a9338-0862-4b53-9176-6072c9023abe"
+    },
+    {
       "pid": "8ac2b59c",
       "nickname": "阿傑",
       "weightPct": 0.10089686098654709,
       "fatPct": 0.1496598639455782,
       "passed": true,
-      "rank": 3,
-      "histKey": "e8964cf1-2a71-4365-a2ca-81506347a3c1"
-    },
-    {
-      "pid": "dc9ec1fb",
-      "nickname": "郭阿斌",
-      "weightPct": 0.08751458576429405,
-      "fatPct": 0.15481171548117154,
-      "passed": true,
       "rank": 4,
-      "histKey": "328a9338-0862-4b53-9176-6072c9023abe"
+      "histKey": "e8964cf1-2a71-4365-a2ca-81506347a3c1"
     },
     {
       "pid": "27f80350",
