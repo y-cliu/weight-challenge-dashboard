@@ -4,9 +4,9 @@
     "totalDays": 100,
     "totalPlayers": 100,
     "passedCount": 37,
-    "reportRateToday": 0.02,
+    "reportRateToday": 0.04,
     "updatedAt": "2026-12-01",
-    "generatedAt": "2026-12-01 16:32"
+    "generatedAt": "2026-12-01 17:34"
   },
   "leaderboard": [
     {
@@ -105,18 +105,18 @@
       "rank": 11
     },
     {
-      "pid": "b7405e59",
-      "nickname": "傑",
-      "weightPct": 0.04860392967942092,
-      "fatPct": 0.1467576791808874,
-      "passed": true,
-      "rank": 12
-    },
-    {
       "pid": "3089de40",
       "nickname": "大心臟的男人",
       "weightPct": 0.023653088042049897,
       "fatPct": 0.2794117647058823,
+      "passed": true,
+      "rank": 12
+    },
+    {
+      "pid": "b7405e59",
+      "nickname": "傑",
+      "weightPct": 0.05894519131334026,
+      "fatPct": 0.11262798634812289,
       "passed": true,
       "rank": 13
     },
