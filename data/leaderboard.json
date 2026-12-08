@@ -3,707 +3,321 @@
     "day": 100,
     "totalDays": 100,
     "totalPlayers": 100,
-    "passedCount": 37,
-    "reportRateToday": 0.06,
-    "updatedAt": "2026-12-01",
-    "generatedAt": "2026-12-02 00:52"
+    "passedCount": 24,
+    "reportRateToday": 0.36,
+    "updatedAt": "2026-12-09",
+    "generatedAt": "2026-12-08 18:58",
+    "final": true
   },
   "leaderboard": [
     {
-      "pid": "aa6c84c9",
-      "nickname": "胖胖班峻毓",
-      "weightPct": 0.14176663031624864,
-      "fatPct": 0.19157088122605362,
+      "pid": "1ed92c63",
+      "nickname": "Wen",
+      "weightPct": 0.13020833333333334,
+      "fatPct": 0.32945736434108525,
       "passed": true,
       "rank": 1,
+      "histKey": "cf397aaf-692b-4085-ac1b-18cb76cca808"
+    },
+    {
+      "pid": "86f28999",
+      "nickname": "小胖仔",
+      "weightPct": 0.1220715166461158,
+      "fatPct": 0.2853982300884957,
+      "passed": true,
+      "rank": 2,
+      "histKey": "59d2d3d5-3d07-4bec-9c43-bf0bbcb98e44"
+    },
+    {
+      "pid": "9fafa607",
+      "nickname": "白",
+      "weightPct": 0.13581395348837205,
+      "fatPct": 0.23931623931623935,
+      "passed": true,
+      "rank": 3,
+      "histKey": "d179fbb7-baf1-46ca-a29e-604f93c8a86f"
+    },
+    {
+      "pid": "aa6c84c9",
+      "nickname": "胖胖班峻毓",
+      "weightPct": 0.13086150490730644,
+      "fatPct": 0.2413793103448276,
+      "passed": true,
+      "rank": 4,
       "histKey": "857cb1aa-94a4-4b83-b8e0-bc2bebb4fd37"
     },
     {
-      "pid": "1ed92c63",
-      "nickname": "Wen",
-      "weightPct": 0.12499999999999993,
-      "fatPct": 0.3023255813953489,
+      "pid": "84eac3ab",
+      "nickname": "夜露死苦",
+      "weightPct": 0.11619718309859162,
+      "fatPct": 0.2290322580645162,
       "passed": true,
-      "rank": 2,
-      "histKey": "cf397aaf-692b-4085-ac1b-18cb76cca808"
+      "rank": 5,
+      "histKey": "07f434ff-11b3-4e53-acc8-ba102f3cc6ed"
     },
     {
       "pid": "dc9ec1fb",
       "nickname": "郭阿斌",
       "weightPct": 0.103850641773629,
-      "fatPct": 0.17991631799163169,
-      "passed": true,
-      "rank": 3,
-      "histKey": "328a9338-0862-4b53-9176-6072c9023abe"
-    },
-    {
-      "pid": "8ac2b59c",
-      "nickname": "阿傑",
-      "weightPct": 0.10089686098654709,
-      "fatPct": 0.1496598639455782,
-      "passed": true,
-      "rank": 4,
-      "histKey": "e8964cf1-2a71-4365-a2ca-81506347a3c1"
-    },
-    {
-      "pid": "27f80350",
-      "nickname": "松阪豬",
-      "weightPct": 0.10689310689310678,
-      "fatPct": 0.12979351032448375,
-      "passed": true,
-      "rockets": 2,
-      "rank": 5,
-      "histKey": "73bbb6ee-f9cf-406a-9d75-b0d3ef2da66f"
-    },
-    {
-      "pid": "8c77daee",
-      "nickname": "火蜥蜴",
-      "weightPct": 0.08069458631256389,
-      "fatPct": 0.15333333333333338,
+      "fatPct": 0.19246861924686184,
       "passed": true,
       "rank": 6
     },
     {
-      "pid": "86f28999",
-      "nickname": "小胖仔",
-      "weightPct": 0.07521578298397034,
-      "fatPct": 0.25884955752212396,
+      "pid": "07cce5f3",
+      "nickname": "姜姜",
+      "weightPct": 0.07533414337788583,
+      "fatPct": 0.1548387096774194,
       "passed": true,
       "rank": 7
     },
     {
-      "pid": "f805593c",
-      "nickname": "體脂消滅官",
-      "weightPct": 0.07317073170731707,
-      "fatPct": 0.24242424242424243,
+      "pid": "79dec2d6",
+      "nickname": "邱吉",
+      "weightPct": 0.10714285714285714,
+      "fatPct": 0.11480362537764352,
       "passed": true,
       "rank": 8
     },
     {
-      "pid": "9d3c0d53",
-      "nickname": "火日立",
-      "weightPct": 0.05614973262032089,
-      "fatPct": 0.2972972972972973,
+      "pid": "8ac2b59c",
+      "nickname": "阿傑",
+      "weightPct": 0.11547085201793718,
+      "fatPct": 0.09523809523809515,
       "passed": true,
-      "rockets": 3,
       "rank": 9
-    },
-    {
-      "pid": "07cce5f3",
-      "nickname": "姜姜",
-      "weightPct": 0.05346294046172529,
-      "fatPct": 0.21612903225806449,
-      "passed": true,
-      "rank": 10
-    },
-    {
-      "pid": "e989771e",
-      "nickname": "品質就是道德",
-      "weightPct": 0.08842297174111215,
-      "fatPct": 0.10704225352112678,
-      "passed": true,
-      "rank": 11
-    },
-    {
-      "pid": "3089de40",
-      "nickname": "大心臟的男人",
-      "weightPct": 0.023653088042049897,
-      "fatPct": 0.2794117647058823,
-      "passed": true,
-      "rank": 12
-    },
-    {
-      "pid": "b7405e59",
-      "nickname": "傑",
-      "weightPct": 0.05894519131334026,
-      "fatPct": 0.11262798634812289,
-      "passed": true,
-      "rank": 13
-    },
-    {
-      "pid": "2d81ddb8",
-      "nickname": "鯊魚",
-      "weightPct": 0.026288117770767616,
-      "fatPct": 0.13741496598639452,
-      "passed": true,
-      "rank": 14
-    },
-    {
-      "pid": "e7cde42c",
-      "nickname": "飛常努力",
-      "weightPct": 0.012638230647709277,
-      "fatPct": 0.20498614958448758,
-      "passed": true,
-      "rank": 15
-    },
-    {
-      "pid": "2c754834",
-      "nickname": "熱量精算大師",
-      "weightPct": 0.09615384615384615,
-      "fatPct": 0.06574394463667815,
-      "passed": true,
-      "rank": 16
-    },
-    {
-      "pid": "61f310ff",
-      "nickname": "刺頭",
-      "weightPct": 0.06855277475516879,
-      "fatPct": 0.08391608391608399,
-      "passed": true,
-      "rank": 17
-    },
-    {
-      "pid": "91c8b675",
-      "nickname": "寶劍",
-      "weightPct": 0.060240963855421686,
-      "fatPct": 0.08745247148288976,
-      "passed": true,
-      "rank": 18
-    },
-    {
-      "pid": "4ceee48e",
-      "nickname": "閃亮亮的頭",
-      "weightPct": 0.05651340996168588,
-      "fatPct": 0.09090909090909093,
-      "passed": true,
-      "rank": 19
-    },
-    {
-      "pid": "79dec2d6",
-      "nickname": "邱吉",
-      "weightPct": 0.053061224489795944,
-      "fatPct": 0.09063444108761329,
-      "passed": true,
-      "rank": 20
-    },
-    {
-      "pid": "adc3b0b2",
-      "nickname": "煩",
-      "weightPct": 0.06492842535787316,
-      "fatPct": 0.0733333333333333,
-      "passed": true,
-      "rank": 21
-    },
-    {
-      "pid": "e94023cf",
-      "nickname": "胖胖虎虎",
-      "weightPct": 0.06454630495790463,
-      "fatPct": 0.059829059829059866,
-      "passed": true,
-      "rank": 22
     },
     {
       "pid": "40b1f679",
       "nickname": "Nnnnnn",
-      "weightPct": 0.04858299595141698,
-      "fatPct": 0.07441860465116286,
+      "weightPct": 0.02327935222672062,
+      "fatPct": 0.18604651162790697,
       "passed": true,
-      "rank": 23
-    },
-    {
-      "pid": "ab987f10",
-      "nickname": "白王",
-      "weightPct": 0.04166666666666675,
-      "fatPct": 0.07560137457044683,
-      "passed": true,
-      "rank": 24
-    },
-    {
-      "pid": "0b09504d",
-      "nickname": "腰瘦瘦",
-      "weightPct": -0.004497751124437738,
-      "fatPct": 0.11845730027548203,
-      "passed": true,
-      "rank": 25
-    },
-    {
-      "pid": "314d5ce3",
-      "nickname": "第一海軍大臣",
-      "weightPct": 0.05109489051094896,
-      "fatPct": 0.058365758754863814,
-      "passed": true,
-      "rank": 26
+      "rank": 10
     },
     {
       "pid": "6cf7d516",
       "nickname": "翔",
-      "weightPct": 0.09774436090225558,
-      "fatPct": 0.003484320557491215,
-      "passed": false,
-      "rank": 27
+      "weightPct": 0.06122448979591825,
+      "fatPct": 0.13588850174216024,
+      "passed": true,
+      "rank": 11
     },
     {
-      "pid": "0b78ade4",
-      "nickname": "巢巢",
-      "weightPct": 0.0772532188841202,
-      "fatPct": 0.021406727828746263,
-      "passed": false,
-      "rank": 28
+      "pid": "2c754834",
+      "nickname": "熱量精算大師",
+      "weightPct": 0.09162895927601819,
+      "fatPct": 0.10380622837370243,
+      "passed": true,
+      "rank": 12
+    },
+    {
+      "pid": "8c77daee",
+      "nickname": "火蜥蜴",
+      "weightPct": 0.06026557711950976,
+      "fatPct": 0.11666666666666667,
+      "passed": true,
+      "rank": 13
+    },
+    {
+      "pid": "ab987f10",
+      "nickname": "白王",
+      "weightPct": 0.0731707317073171,
+      "fatPct": 0.10309278350515463,
+      "passed": true,
+      "rank": 14
+    },
+    {
+      "pid": "e989771e",
+      "nickname": "品質就是道德",
+      "weightPct": 0.06289881494986331,
+      "fatPct": 0.11267605633802817,
+      "passed": true,
+      "rank": 15
     },
     {
       "pid": "43519314",
       "nickname": "可以自己取名",
-      "weightPct": 0.04424778761061947,
-      "fatPct": 0.0536398467432951,
+      "weightPct": 0.0497787610619469,
+      "fatPct": 0.12260536398467443,
       "passed": true,
-      "rank": 29
+      "rank": 16
     },
     {
-      "pid": "0823651e",
-      "nickname": "胖",
-      "weightPct": 0.030120481927710847,
-      "fatPct": 0.06727828746177378,
+      "pid": "c78520af",
+      "nickname": "阿泰",
+      "weightPct": 0.07311827956989245,
+      "fatPct": 0.09907120743034044,
       "passed": true,
-      "rank": 30
+      "rank": 17
     },
     {
-      "pid": "58945cc1",
-      "nickname": "網咖8小",
-      "weightPct": 0.004789272030651341,
-      "fatPct": 0.091588785046729,
+      "pid": "27f80350",
+      "nickname": "松阪豬",
+      "weightPct": 0.06693306693306682,
+      "fatPct": 0.10029498525073742,
       "passed": true,
-      "rank": 31
+      "rank": 18
+    },
+    {
+      "pid": "0b09504d",
+      "nickname": "腰瘦瘦",
+      "weightPct": 0.029985007496251874,
+      "fatPct": 0.12947658402203846,
+      "passed": true,
+      "rank": 19
     },
     {
       "pid": "9466cc32",
       "nickname": "吃頓飯壓壓驚",
-      "weightPct": 0.035187287173666225,
-      "fatPct": 0.06040268456375841,
+      "weightPct": 0.052213393870601525,
+      "fatPct": 0.07382550335570467,
       "passed": true,
-      "rank": 32
+      "rank": 20
     },
     {
-      "pid": "3d6d2ba0",
-      "nickname": "小邱邱",
-      "weightPct": 0.027431421446384073,
-      "fatPct": 0.06270627062706277,
+      "pid": "b7405e59",
+      "nickname": "傑",
+      "weightPct": 0.06514994829369179,
+      "fatPct": 0.051194539249146756,
       "passed": true,
-      "rank": 33
+      "rank": 21
     },
     {
-      "pid": "32de19f4",
-      "nickname": "通資連小鳥胃",
-      "weightPct": 0.03787103377686799,
-      "fatPct": 0.047619047619047616,
-      "passed": false,
-      "rank": 34
-    },
-    {
-      "pid": "1c738cd4",
-      "nickname": "吸收好",
-      "weightPct": 0.015267175572519146,
-      "fatPct": 0.06896551724137931,
+      "pid": "0823651e",
+      "nickname": "胖",
+      "weightPct": 0.05722891566265049,
+      "fatPct": 0.05810397553516826,
       "passed": true,
-      "rank": 35
+      "rank": 22
     },
     {
-      "pid": "ab3fd63c",
-      "nickname": "DD",
-      "weightPct": 0.0046168051708217915,
-      "fatPct": 0.06691449814126384,
+      "pid": "995582f5",
+      "nickname": "Newjay",
+      "weightPct": 0.059808612440191394,
+      "fatPct": 0.0472727272727273,
+      "passed": false,
+      "rank": 23
+    },
+    {
+      "pid": "314d5ce3",
+      "nickname": "第一海軍大臣",
+      "weightPct": 0.043795620437956234,
+      "fatPct": 0.058365758754863814,
       "passed": true,
-      "rank": 36
-    },
-    {
-      "pid": "3730d919",
-      "nickname": "羊羊愛吃飯",
-      "weightPct": 0.01038781163434903,
-      "fatPct": 0.05555555555555555,
-      "passed": true,
-      "rank": 37
-    },
-    {
-      "pid": "84eac3ab",
-      "nickname": "夜露死苦",
-      "weightPct": 0.11267605633802827,
-      "fatPct": -0.054838709677419446,
-      "passed": true,
-      "rank": 38
-    },
-    {
-      "pid": "641c4f3b",
-      "nickname": "綠豆蒜",
-      "weightPct": 0.049019607843137254,
-      "fatPct": "",
-      "passed": false,
-      "rank": 39
-    },
-    {
-      "pid": "43651bb4",
-      "nickname": "江77",
-      "weightPct": 0.04534606205250594,
-      "fatPct": "",
-      "passed": false,
-      "rank": 40
-    },
-    {
-      "pid": "8d5cd12d",
-      "nickname": "John",
-      "weightPct": 0.03729838709677422,
-      "fatPct": 0.0033222591362126715,
-      "passed": false,
-      "rank": 41
-    },
-    {
-      "pid": "16981caf",
-      "nickname": "A5和牛",
-      "weightPct": 0.0384615384615384,
-      "fatPct": "",
-      "passed": false,
-      "rank": 42
-    },
-    {
-      "pid": "628995ff",
-      "nickname": "第一名是我的",
-      "weightPct": 0.03999999999999997,
-      "fatPct": -0.003095975232198187,
-      "passed": false,
-      "rank": 43
-    },
-    {
-      "pid": "cb4c10e9",
-      "nickname": "叫我第一名",
-      "weightPct": 0.004420866489832007,
-      "fatPct": 0.03012048192771084,
-      "passed": false,
-      "rank": 44
-    },
-    {
-      "pid": "3d34da95",
-      "nickname": "生命鬥士",
-      "weightPct": 0.03407880724174657,
-      "fatPct": "",
-      "passed": false,
-      "rank": 45
-    },
-    {
-      "pid": "daa4c7c4",
-      "nickname": "阿正",
-      "weightPct": -0.0055248618784530384,
-      "fatPct": 0.038461538461538464,
-      "passed": false,
-      "rank": 46
-    },
-    {
-      "pid": "7e191fc7",
-      "nickname": "牧牧",
-      "weightPct": 0.03260869565217395,
-      "fatPct": "",
-      "passed": false,
-      "rank": 47
-    },
-    {
-      "pid": "33df67af",
-      "nickname": "豪",
-      "weightPct": 0.03229527104959627,
-      "fatPct": 0,
-      "passed": false,
-      "rank": 48
-    },
-    {
-      "pid": "5e73f6c4",
-      "nickname": "大威",
-      "weightPct": 0.011299435028248614,
-      "fatPct": 0.02077151335311581,
-      "passed": false,
-      "rank": 49
-    },
-    {
-      "pid": "24a64d66",
-      "nickname": "Rylan",
-      "weightPct": -0.019334049409237504,
-      "fatPct": 0.05066666666666663,
-      "passed": true,
-      "rank": 50
-    },
-    {
-      "pid": "6f376100",
-      "nickname": "每月欠薪15",
-      "weightPct": 0.02950152594099686,
-      "fatPct": "",
-      "passed": false,
-      "rank": 51
-    },
-    {
-      "pid": "8affee5d",
-      "nickname": "麻麻",
-      "weightPct": 0.0131771595900438,
-      "fatPct": 0.016233766233766232,
-      "passed": false,
-      "rank": 52
-    },
-    {
-      "pid": "d8b99db7",
-      "nickname": "黃胖子",
-      "weightPct": 0.026819923371647438,
-      "fatPct": "",
-      "passed": false,
-      "rank": 53
-    },
-    {
-      "pid": "60382873",
-      "nickname": "salmon",
-      "weightPct": 0.02542372881355938,
-      "fatPct": "",
-      "passed": false,
-      "rank": 54
-    },
-    {
-      "pid": "fbcf9cdb",
-      "nickname": "帆帆",
-      "weightPct": 0.02207505518763797,
-      "fatPct": "",
-      "passed": false,
-      "rank": 55
-    },
-    {
-      "pid": "4fbd0dd1",
-      "nickname": "初心者",
-      "weightPct": 0.006543075245365414,
-      "fatPct": 0.015384615384615385,
-      "passed": false,
-      "rank": 56
-    },
-    {
-      "pid": "6fa9a1e3",
-      "nickname": "xiang",
-      "weightPct": 0.001680672268907587,
-      "fatPct": 0.019736842105263087,
-      "passed": false,
-      "rank": 57
-    },
-    {
-      "pid": "276c8876",
-      "nickname": "小悅",
-      "weightPct": 0.020707070707070677,
-      "fatPct": "",
-      "passed": false,
-      "rank": 58
-    },
-    {
-      "pid": "704bb612",
-      "nickname": "儒儒米",
-      "weightPct": 0.028459273797841075,
-      "fatPct": -0.008645533141210292,
-      "passed": false,
-      "rank": 59
-    },
-    {
-      "pid": "47dba6e3",
-      "nickname": "楊哲嘉",
-      "weightPct": 0.01827956989247315,
-      "fatPct": "",
-      "passed": false,
-      "rank": 60
-    },
-    {
-      "pid": "c15a7522",
-      "nickname": "10天就破功",
-      "weightPct": 0.01769911504424788,
-      "fatPct": "",
-      "passed": false,
-      "rank": 61
+      "rank": 24
     },
     {
       "pid": "1e81557b",
       "nickname": "喇叭是我的",
-      "weightPct": 0.017142857142857144,
-      "fatPct": 0,
+      "weightPct": 0.05142857142857143,
+      "fatPct": 0.04040404040404038,
       "passed": false,
-      "rank": 62
-    },
-    {
-      "pid": "6955ceea",
-      "nickname": "凝視之眼",
-      "weightPct": 0.013221153846153948,
-      "fatPct": 0,
-      "passed": false,
-      "rank": 63
-    },
-    {
-      "pid": "e625a85d",
-      "nickname": "tung",
-      "weightPct": 0.012605042016806753,
-      "fatPct": 0,
-      "passed": false,
-      "rank": 64
-    },
-    {
-      "pid": "1b9abb75",
-      "nickname": "阿德",
-      "weightPct": 0.01145038167938934,
-      "fatPct": "",
-      "passed": false,
-      "rank": 65
-    },
-    {
-      "pid": "ac03691c",
-      "nickname": "建均",
-      "weightPct": -0.0022246941045604963,
-      "fatPct": 0.003663003663003715,
-      "passed": false,
-      "rank": 66
-    },
-    {
-      "pid": "4714ed9a",
-      "nickname": "明天再減肥",
-      "weightPct": 0,
-      "fatPct": "",
-      "passed": false,
-      "rank": 67
-    },
-    {
-      "pid": "4061d8e5",
-      "nickname": "晉",
-      "weightPct": -0.0010438413361169992,
-      "fatPct": "",
-      "passed": false,
-      "rank": 68
-    },
-    {
-      "pid": "6013e654",
-      "nickname": "King",
-      "weightPct": -0.003738317757009399,
-      "fatPct": "",
-      "passed": false,
-      "rank": 69
-    },
-    {
-      "pid": "e7e4b5b0",
-      "nickname": "謝浩恩",
-      "weightPct": -0.0062893081761005686,
-      "fatPct": "",
-      "passed": false,
-      "rank": 70
-    },
-    {
-      "pid": "4e937ca1",
-      "nickname": "喇叭勢在必得",
-      "weightPct": -0.009101251422070501,
-      "fatPct": "",
-      "passed": false,
-      "rank": 71
-    },
-    {
-      "pid": "5dc0bfe4",
-      "nickname": "建宏",
-      "weightPct": 0.00547645125958379,
-      "fatPct": -0.0165016501650165,
-      "passed": false,
-      "rank": 72
-    },
-    {
-      "pid": "3523ba7a",
-      "nickname": "蛤",
-      "weightPct": 0.02011494252873571,
-      "fatPct": -0.03438395415472788,
-      "passed": false,
-      "rank": 73
-    },
-    {
-      "pid": "9fafa607",
-      "nickname": "白",
-      "weightPct": 0.12558139534883722,
-      "fatPct": -0.14529914529914534,
-      "passed": true,
-      "rockets": 1,
-      "rank": 74
+      "rank": 25
     },
     {
       "pid": "22195f75",
       "nickname": "肥龍在天",
-      "weightPct": -0.027611044417767072,
-      "fatPct": 0.0035842293906809273,
-      "passed": false,
-      "rank": 75
+      "weightPct": -0.0036014405762304583,
+      "fatPct": 0.06810035842293902,
+      "passed": true,
+      "rank": 26
     },
     {
-      "pid": "6e63de1a",
-      "nickname": "我會變瘦",
-      "weightPct": -0.026467203682393522,
-      "fatPct": "",
+      "pid": "fbcf9cdb",
+      "nickname": "帆帆",
+      "weightPct": 0.03421633554083879,
+      "fatPct": 0.02280130293159607,
       "passed": false,
-      "rank": 76
+      "rank": 27
     },
     {
-      "pid": "4c856b4e",
-      "nickname": "阿翔",
-      "weightPct": 0,
-      "fatPct": -0.04558823529411772,
+      "pid": "285b8b8f",
+      "nickname": "水牛",
+      "weightPct": 0.015550239234449727,
+      "fatPct": 0.03396226415094334,
       "passed": false,
-      "rank": 77
-    },
-    {
-      "pid": "a353441e",
-      "nickname": "嘎嘎",
-      "weightPct": 0.006849315068493086,
-      "fatPct": -0.05498281786941573,
-      "passed": false,
-      "rank": 78
-    },
-    {
-      "pid": "9440021b",
-      "nickname": "菱角頭",
-      "weightPct": 0.007858546168958714,
-      "fatPct": -0.058020477815699634,
-      "passed": false,
-      "rank": 79
-    },
-    {
-      "pid": "6ecd065a",
-      "nickname": "WJay",
-      "weightPct": 0.008800880088008925,
-      "fatPct": -0.06451612903225809,
-      "passed": false,
-      "rank": 80
-    },
-    {
-      "pid": "01b1b7ec",
-      "nickname": "肉雲",
-      "weightPct": -0.06455142231947474,
-      "fatPct": "",
-      "passed": false,
-      "rank": 81
-    },
-    {
-      "pid": "9fb983ee",
-      "nickname": "嗨",
-      "weightPct": 0.001680672268907587,
-      "fatPct": -0.12021857923497263,
-      "passed": false,
-      "rank": 82
-    },
-    {
-      "pid": "37682215",
-      "nickname": "-冬-",
-      "weightPct": 0.019170984455958492,
-      "fatPct": -0.16491228070175448,
-      "passed": false,
-      "rank": 83
-    },
-    {
-      "pid": "2ccc20f7",
-      "nickname": "FWALT",
-      "weightPct": 0.013774104683195593,
-      "fatPct": -0.16346153846153838,
-      "passed": false,
-      "rank": 84
-    },
-    {
-      "pid": "8f2ec2ae",
-      "nickname": "被叫錯的阿絃",
-      "weightPct": -0.016835016835016835,
-      "fatPct": -0.14754098360655746,
-      "passed": false,
-      "rank": 85
+      "rank": 28
     },
     {
       "pid": "669fd666",
       "nickname": "閃亮亮少年",
-      "weightPct": -0.44142614601018687,
+      "weightPct": 0.03904923599320878,
+      "fatPct": 0.009146341463414549,
+      "passed": false,
+      "rank": 29
+    },
+    {
+      "pid": "6955ceea",
+      "nickname": "凝視之眼",
+      "weightPct": 0.018028846153846152,
+      "fatPct": 0.026119402985074598,
+      "passed": false,
+      "rank": 30
+    },
+    {
+      "pid": "d8b99db7",
+      "nickname": "黃胖子",
+      "weightPct": 0.014048531289910527,
+      "fatPct": 0.023569023569023545,
+      "passed": false,
+      "rank": 31
+    },
+    {
+      "pid": "16981caf",
+      "nickname": "A5和牛",
+      "weightPct": -0.016025641025641028,
+      "fatPct": 0.045454545454545525,
+      "passed": false,
+      "rank": 32
+    },
+    {
+      "pid": "b4edac2c",
+      "nickname": "HBK",
+      "weightPct": 0.007920792079207893,
+      "fatPct": -0.012903225806451568,
+      "passed": false,
+      "rank": 33
+    },
+    {
+      "pid": "24a64d66",
+      "nickname": "Rylan",
+      "weightPct": 0.0053705692803437165,
+      "fatPct": -0.021333333333333256,
+      "passed": false,
+      "rank": 34
+    },
+    {
+      "pid": "47dba6e3",
+      "nickname": "楊哲嘉",
+      "weightPct": -0.00967741935483877,
+      "fatPct": -0.006993006993006968,
+      "passed": false,
+      "rank": 35
+    },
+    {
+      "pid": "ac03691c",
+      "nickname": "建均",
+      "weightPct": -0.05116796440489426,
+      "fatPct": -0.0073260073260073,
+      "passed": false,
+      "rank": 36
+    },
+    {
+      "pid": "e94023cf",
+      "nickname": "胖胖虎虎",
+      "weightPct": "",
       "fatPct": "",
       "passed": false,
-      "rank": 86
+      "rank": 37
+    },
+    {
+      "pid": "704bb612",
+      "nickname": "儒儒米",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 38
     },
     {
       "pid": "6e3323ad",
@@ -711,7 +325,55 @@
       "weightPct": "",
       "fatPct": "",
       "passed": false,
-      "rank": 87
+      "rank": 39
+    },
+    {
+      "pid": "6013e654",
+      "nickname": "King",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 40
+    },
+    {
+      "pid": "5e73f6c4",
+      "nickname": "大威",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 41
+    },
+    {
+      "pid": "e7cde42c",
+      "nickname": "飛常努力",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 42
+    },
+    {
+      "pid": "61f310ff",
+      "nickname": "刺頭",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 43
+    },
+    {
+      "pid": "1b9abb75",
+      "nickname": "阿德",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 44
+    },
+    {
+      "pid": "60382873",
+      "nickname": "salmon",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 45
     },
     {
       "pid": "f3bac57b",
@@ -719,15 +381,135 @@
       "weightPct": "",
       "fatPct": "",
       "passed": false,
-      "rank": 88
+      "rank": 46
     },
     {
-      "pid": "285b8b8f",
-      "nickname": "水牛",
+      "pid": "8f2ec2ae",
+      "nickname": "被叫錯的阿絃",
       "weightPct": "",
       "fatPct": "",
       "passed": false,
-      "rank": 89
+      "rank": 47
+    },
+    {
+      "pid": "adc3b0b2",
+      "nickname": "煩",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 48
+    },
+    {
+      "pid": "3d34da95",
+      "nickname": "生命鬥士",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 49
+    },
+    {
+      "pid": "4e937ca1",
+      "nickname": "喇叭勢在必得",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 50
+    },
+    {
+      "pid": "58945cc1",
+      "nickname": "網咖8小",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 51
+    },
+    {
+      "pid": "01b1b7ec",
+      "nickname": "肉雲",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 52
+    },
+    {
+      "pid": "4c856b4e",
+      "nickname": "阿翔",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 53
+    },
+    {
+      "pid": "276c8876",
+      "nickname": "小悅",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 54
+    },
+    {
+      "pid": "1c738cd4",
+      "nickname": "吸收好",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 55
+    },
+    {
+      "pid": "6fa9a1e3",
+      "nickname": "xiang",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 56
+    },
+    {
+      "pid": "43651bb4",
+      "nickname": "江77",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 57
+    },
+    {
+      "pid": "4ceee48e",
+      "nickname": "閃亮亮的頭",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 58
+    },
+    {
+      "pid": "8affee5d",
+      "nickname": "麻麻",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 59
+    },
+    {
+      "pid": "5dc0bfe4",
+      "nickname": "建宏",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 60
+    },
+    {
+      "pid": "4061d8e5",
+      "nickname": "晉",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 61
+    },
+    {
+      "pid": "33df67af",
+      "nickname": "豪",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 62
     },
     {
       "pid": "09262f1e",
@@ -735,15 +517,15 @@
       "weightPct": "",
       "fatPct": "",
       "passed": false,
-      "rank": 90
+      "rank": 63
     },
     {
-      "pid": "995582f5",
-      "nickname": "Newjay",
+      "pid": "e7e4b5b0",
+      "nickname": "謝浩恩",
       "weightPct": "",
       "fatPct": "",
       "passed": false,
-      "rank": 91
+      "rank": 64
     },
     {
       "pid": "b35362a4",
@@ -751,7 +533,31 @@
       "weightPct": "",
       "fatPct": "",
       "passed": false,
-      "rank": 92
+      "rank": 65
+    },
+    {
+      "pid": "9fb983ee",
+      "nickname": "嗨",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 66
+    },
+    {
+      "pid": "628995ff",
+      "nickname": "第一名是我的",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 67
+    },
+    {
+      "pid": "6e63de1a",
+      "nickname": "我會變瘦",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 68
     },
     {
       "pid": "b32868fd",
@@ -759,7 +565,7 @@
       "weightPct": "",
       "fatPct": "",
       "passed": false,
-      "rank": 93
+      "rank": 69
     },
     {
       "pid": "d2e96594",
@@ -767,23 +573,23 @@
       "weightPct": "",
       "fatPct": "",
       "passed": false,
-      "rank": 94
+      "rank": 70
     },
     {
-      "pid": "b4edac2c",
-      "nickname": "HBK",
+      "pid": "c15a7522",
+      "nickname": "10天就破功",
       "weightPct": "",
       "fatPct": "",
       "passed": false,
-      "rank": 95
+      "rank": 71
     },
     {
-      "pid": "c78520af",
-      "nickname": "阿泰",
+      "pid": "3d6d2ba0",
+      "nickname": "小邱邱",
       "weightPct": "",
       "fatPct": "",
       "passed": false,
-      "rank": 96
+      "rank": 72
     },
     {
       "pid": "97dba7fd",
@@ -791,7 +597,23 @@
       "weightPct": "",
       "fatPct": "",
       "passed": false,
-      "rank": 97
+      "rank": 73
+    },
+    {
+      "pid": "37682215",
+      "nickname": "-冬-",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 74
+    },
+    {
+      "pid": "6ecd065a",
+      "nickname": "WJay",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 75
     },
     {
       "pid": "cafbe1ca",
@@ -799,7 +621,87 @@
       "weightPct": "",
       "fatPct": "",
       "passed": false,
-      "rank": 98
+      "rank": 76
+    },
+    {
+      "pid": "ab3fd63c",
+      "nickname": "DD",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 77
+    },
+    {
+      "pid": "f805593c",
+      "nickname": "體脂消滅官",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 78
+    },
+    {
+      "pid": "3730d919",
+      "nickname": "羊羊愛吃飯",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 79
+    },
+    {
+      "pid": "3089de40",
+      "nickname": "大心臟的男人",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 80
+    },
+    {
+      "pid": "8d5cd12d",
+      "nickname": "John",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 81
+    },
+    {
+      "pid": "0b78ade4",
+      "nickname": "巢巢",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 82
+    },
+    {
+      "pid": "3523ba7a",
+      "nickname": "蛤",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 83
+    },
+    {
+      "pid": "a353441e",
+      "nickname": "嘎嘎",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 84
+    },
+    {
+      "pid": "9440021b",
+      "nickname": "菱角頭",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 85
+    },
+    {
+      "pid": "cb4c10e9",
+      "nickname": "叫我第一名",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 86
     },
     {
       "pid": "ba22f096",
@@ -807,11 +709,107 @@
       "weightPct": "",
       "fatPct": "",
       "passed": false,
-      "rank": 99
+      "rank": 87
+    },
+    {
+      "pid": "9d3c0d53",
+      "nickname": "火日立",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 88
+    },
+    {
+      "pid": "e625a85d",
+      "nickname": "tung",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 89
     },
     {
       "pid": "0ca30bc0",
       "nickname": "為了電器",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 90
+    },
+    {
+      "pid": "91c8b675",
+      "nickname": "寶劍",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 91
+    },
+    {
+      "pid": "4714ed9a",
+      "nickname": "明天再減肥",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 92
+    },
+    {
+      "pid": "2ccc20f7",
+      "nickname": "FWALT",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 93
+    },
+    {
+      "pid": "7e191fc7",
+      "nickname": "牧牧",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 94
+    },
+    {
+      "pid": "32de19f4",
+      "nickname": "通資連小鳥胃",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 95
+    },
+    {
+      "pid": "2d81ddb8",
+      "nickname": "鯊魚",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 96
+    },
+    {
+      "pid": "641c4f3b",
+      "nickname": "綠豆蒜",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 97
+    },
+    {
+      "pid": "6f376100",
+      "nickname": "每月欠薪15",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 98
+    },
+    {
+      "pid": "daa4c7c4",
+      "nickname": "阿正",
+      "weightPct": "",
+      "fatPct": "",
+      "passed": false,
+      "rank": 99
+    },
+    {
+      "pid": "4fbd0dd1",
+      "nickname": "初心者",
       "weightPct": "",
       "fatPct": "",
       "passed": false,
