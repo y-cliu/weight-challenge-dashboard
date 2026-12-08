@@ -191,6 +191,13 @@ async function init(){
     return;
   }
 
+  // ===== 期末成績公布前改成 true；公布時改回 false 即可恢復個人成績查詢 =====
+  const RESULTS_LOCKED = true;
+  if (RESULTS_LOCKED) {
+    setState('🧮 期末成績計算中，最終成績確認後將開放查詢，敬請期待！', true);
+    return;
+  }
+
   const params = new URLSearchParams(window.location.search);
   const pid = params.get('p');   // 公開代碼
   const key = params.get('c');   // 歷史金鑰（注意：不是表單驗證碼）
