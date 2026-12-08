@@ -183,7 +183,25 @@ const medals = ['🥇','🥈','🥉'];
 
 function pct(v){ return (v===null || v===undefined || v==='') ? '—' : (v*100).toFixed(1)+'%'; }
 
+// ===== 期末成績公布前改成 true；公布時改回 false 即可恢復排行榜 =====
+const RESULTS_LOCKED = true;
+
+function showCalculating(){
+  document.getElementById('dayNum').innerHTML = `100<span> / 100 天</span>`;
+  document.getElementById('trackFill').style.width = '100%';
+  document.getElementById('updatedAt').textContent = '挑戰圓滿結束';
+  ['totalPlayers','passedCount','reportRate'].forEach(id => document.getElementById(id).textContent = '--');
+  const empty = document.getElementById('rosterEmpty');
+  empty.style.display = 'block';
+  empty.innerHTML = '🧮 期末成績計算中<br><span style="font-size:13px">感謝大家100天的努力，最終成績將於確認後公布，敬請期待！</span>';
+  document.querySelectorAll('.section-title')[1].style.display = 'none';
+  document.querySelector('.chart-box').style.display = 'none';
+  document.getElementById('legend').style.display = 'none';
+  document.querySelector('.footer-note').textContent = '';
+}
+
 async function loadDashboard(){
+  if (RESULTS_LOCKED) { showCalculating(); return; }
   try{
     const lbRes = await fetch('./data/leaderboard.json', {cache:'no-store'});
     const lb = await lbRes.json();
