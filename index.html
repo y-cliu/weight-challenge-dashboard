@@ -184,7 +184,7 @@ const medals = ['🥇','🥈','🥉'];
 function pct(v){ return (v===null || v===undefined || v==='') ? '—' : (v*100).toFixed(1)+'%'; }
 
 // ===== 期末成績公布前改成 true；公布時改回 false 即可恢復排行榜 =====
-const RESULTS_LOCKED = true;
+const RESULTS_LOCKED = false;
 
 function showCalculating(){
   document.getElementById('dayNum').innerHTML = `100<span> / 100 天</span>`;
